@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 36368,
+      "sha256": "04fae65882cc70494498b082c7a86a5d25bf21f625a82e9b6722a982865ee7cf"
+    },
+    "report.md": {
+      "bytes": 2217,
+      "sha256": "9ce9fee2de14c64ec6bb01e9ef92383c923b8169ab18fb53e803afd73fa6bdd4"
+    }
+  },
+  "created_at": "2026-12-04T11:25:50Z",
+  "engine": "framework_eval",
+  "engine_module": "cain_a75_engines/frameworkeval/engine.py",
+  "name": "Framework Evaluation Review",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-058",
+  "status": "DELIVERABLE"
+}
